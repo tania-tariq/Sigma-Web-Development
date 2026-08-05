@@ -1,0 +1,12 @@
+.red{
+    color: rgb(90, 45, 45);
+}
+.bg-red{
+    background-color: rgb(254, 13, 13);
+}
+
+#First{
+    background-color: rgb(93, 164, 48);
+}
+/* classes are shown by using a period (.) before the class name */
+/* ids are shown by using a hash (#) before the id name */

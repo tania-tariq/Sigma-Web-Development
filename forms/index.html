@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Forms</h1>
+    <form action="post">
+        <div>
+            <label for="username">Username</label>
+            <input type="text" name="username" id="username" placeholder=" Enter your Username">
+        </div>
+        <div>
+            <label for="password">Password</label>
+            <input type="password" name="password" id="password" placeholder=" Enter your Password">
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" placeholder=" Enter your Email">
+        </div>
+        <div>
+            <label for="gender">Male</label>
+            <input type="radio" name="gender" id="gender" value="male">
+            <label for="gender">Female</label>
+            <input type="radio" name="gender" id="gender" value="female">
+        </div>
+        <div>
+            <label for="car">Car</label>
+            <select name="Car">
+                <option value="volvo">Volvo</option>
+                <option value="bmw" selected>BMW</option>
+                <!-- selected attribute for a particular option that's selected automatically -->
+                <option value="audi">Audi</option>
+            </select>
+        </div>
+        <div>
+            <!-- value mean jo server ko data jaye ga tick hony py wo yes hoga like STU=yes -->
+            Are you a student? <input type="checkbox" name="STU" id="STU" value="yes">
+        </div>
+        <div>
+            <label for="textarea">Tell us about yourself</label>
+            <textarea id="textarea" cols="400" rows="4"> </textarea>
+        </div>
+        <div>
+            <input type="submit" value="Submit">
+        </div>
+
+    </form>
+
+</body>
+</html>

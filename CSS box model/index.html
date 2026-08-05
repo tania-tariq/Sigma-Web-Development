@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model: Margin and Padding Border</title>
+    <style>
+        .box {
+            background-color: lightblue;
+        }
+
+        .box1 {
+            color: red;
+            /* top right bottom left */
+            margin: 20px 20px 10px;
+            margin-right: 10px;
+            padding: 20px;
+            height:200px;
+            border:5px solid black;
+            /* include padding and width and height */
+            box-sizing:border-box
+        }
+        .box2 {
+            color: rgb(187, 57, 165);
+            /* top bottom left right */
+            margin: 20px 20px;
+            width: 550px;
+            border:5px solid rgb(174, 194, 85);
+            /* include padding and width and height */
+            box-sizing:border-box
+        }
+        /* margin collapse means that when two vertical margins meet, they form a single margin whose size is the larger of the two */
+    </style>
+</head>
+
+<body>
+    <div class="box box1">I am a box</div>
+    <div class="box box2">I am another box</div>
+</body>
+
+</html>

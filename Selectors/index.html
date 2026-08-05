@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Elementor Selector */
+        div{
+            color: rgb(15, 14, 14);
+            background-color: rgb(138, 138, 178);
+        }
+        /* class selector */
+        .red {
+            color: red;
+            background-color: rgb(138, 138, 178);
+        }
+        /* ID selector */
+        #black {
+            color: black;
+            background-color: rgb(138, 138, 178);
+        }
+        /* child selector */
+        div > p {
+            background-color: blue;
+        }
+        /* descendant selector */
+        div p {
+            background-color: rgb(213, 54, 142);
+        }
+        /* universal selector */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        /* Pseodo selector */
+        a:link{
+            color: red;
+        }
+        a:visited{
+            color: blue;
+        }
+        a:active{
+            color: green;
+        }
+        a:hover{
+            color: yellow;
+        }
+        p:first-child{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <p>guys</p>
+        <p>frndz</p>
+
+    </main>
+    <div>
+        hey I am a div
+        <article>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.
+            </p>
+        </article>
+        </div>
+    <div class="red">
+        hey I am another div
+    </div>
+    <div id="black">
+        cutie div here
+    </div>
+    <a href="https://www.google.com" target="_blank">Go toGoogle</a>
+</body>
+</html>
