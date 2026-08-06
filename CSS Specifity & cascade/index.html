@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Specificity & Cascade</title>
+    <style>
+        /* Universal Selector: 0
+           Element selectors and pseudo-elements: 1
+           Class selectors, attribute selectors, and pseudo-classes: 10
+           ID selectors: 100
+           Inline styles: 1000 */
+        .purple {
+            color: purple;
+        }
+
+        .red {
+            color: red;
+        }
+
+        .blue {
+            color: blue;
+        }
+        
+        [zuchy]{
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="purple red blue">Hello guys</h1>
+    <!-- attribute selector -->
+    <h2 class="aqua green yellow" zuchy="a">Welcome guys</h2>
+    <!-- Position and order of appearance: same selector then last one wins, but if they are different selectors then specificity wins -->
+    <!-- Specificity:(inline > ID > class > element > universal)
+Origin: browser add some style by defualt
+Importance: inline style can be override by !important rule type -->
+</body>
+
+</html>
