@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css display property</title>
+    <style>
+        /* about display property  */
+        /* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/display */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .box {
+            box-sizing: border-box;
+            border: 2px solid black;
+            /* inline make div to inline element but there's no chages occur if we addd margin r height on top otherise padding and all others are aplying easily so we have to use inline block */
+            display: inline-block;
+            margin: 20px;
+            padding: 20px;
+        }
+        .box1{
+            /* display:none; */
+            display:inline-flex
+        }
+        .box2{
+            display:flex;
+            justify-content: center;
+            visibility: hidden;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box box1">I am a learner</div>
+    <div class="box">I am a student</div>
+</body>
+
+</html>

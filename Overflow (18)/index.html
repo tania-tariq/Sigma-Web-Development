@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 20vw;
+            height: 20vh;
+            border: 2px solid black;
+            /* adjust according to content */
+            overflow: auto;
+            /* for text overflow elipsis,, white space,overflow are compulsory */
+            text-overflow: ellipsis;
+            /* no data below down */
+            white-space: nowrap;
+            /* x y */
+            overflow: auto hidden;
+           
+        }
+        .box1{
+            width: 30vw;
+            height: 30vh;
+            /*extra content cut  */
+            text-overflow: clip;
+            white-space: nowrap;
+             overflow-x: auto;
+            overflow-y: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"> I am a good girl Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum adipisci ipsum nam
+        omnis non id iure. Laboriosam dolorem quas animi maxime provident! Delectus voluptatum corporis, doloremque,
+        fugit iure molestias ad, fuga consequuntur totam nostrum velit et repellat unde magni aperiam necessitatibus.
+        Temporibus animi minima maiores?</div>
+    <div class="box box1"> hey Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem minus magnam, asperiores
+        assumenda sunt aperiam nam veritatis. Optio neque voluptatibus error repellat quas vel illo quia? Veniam in
+        nihil consectetur minima eos nisi! Minus, aut! Ipsa rem similique architecto eum officia at consequuntur
+        molestiae. Consequuntur accusantium explicabo cum! Commodi, incidunt.</div>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border: 2px solid black;
+            padding: 20px;
+            /* h_offset v_offset blur spread color inset */
+            box-shadow: 5px 5px 10px rgba(183, 108, 108, 0.5) inset;
+        }
+        .Text-element{
+            /* width style color */
+            outline: 2px solid red;
+            /* inside the container border apply */
+            border:3px solid green;
+            /* mtlb hum easily border brha skty h outline offset s but "border" m ye hum n kr skty*/
+            outline-offset: 10px;
+            /* border radius deta h chnges kr skty but outline m n kr skty */
+            border-radius: 10px;
+            /* right side,neechy,blur,color */
+            text-shadow: 2px 4px 2px rgb(216, 176, 211);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        I am a box
+    </div>
+    <p class="Text-element">Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam saepe veritatis voluptate nam quisquam facilis, adipisci, itaque exercitationem alias aliquam eius sint hic optio assumenda fuga modi tempore rerum velit qui repellat dolor molestiae doloremque.</p>
+    
+</body>
+</html>
